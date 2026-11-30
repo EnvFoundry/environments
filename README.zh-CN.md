@@ -2,7 +2,7 @@
 
 **面向自主研究的开放环境。**
 
-[English](README.md) · [环境目录](catalog.json) · [连接说明](CONNECT.md) · [参与开发](CONTRIBUTING.md)
+[English](README.md) · [环境目录](catalog.json) · [创建研究环境](AUTHORING.zh-CN.md) · [连接说明](CONNECT.md) · [参与开发](CONTRIBUTING.md)
 
 EnvFoundry 是持续构建、维护和扩展研究环境的工坊。研究环境把一类工作所需的软件、资源、操作和记录组织起来，供研究人员与 Agent 使用。
 
@@ -57,6 +57,8 @@ IOP 与光学环境分别提供测量结果和实验轨迹。扩展组合时，�
 系统可以获取目录，也可以固定一个版本随产品分发。复现实验时固定各环境的提交或发布版本。`reviewed_revision` 是目录描述对应的代码版本，并非自动追踪最新提交的指针。
 
 ## 后续开发
+
+[创建研究环境](AUTHORING.zh-CN.md)提供可直接交给开发 Agent 的提示词、内容组织方式，以及通用 Agent 与 Origo 接入说明。[English guide](AUTHORING.md)。
 
 新开发和 PR 以 EnvFoundry 下的对应仓库为主。当前安装包可从 [IOP 发布页](https://github.com/EnvFoundry/IOP/releases)和[光学实验室发布页](https://github.com/EnvFoundry/Optics-Photonics-AI-Lab/releases)下载。`Cherish0925` 下的四个原仓库完整保留，已有提交、讨论、历史发布包和链接继续可用。各仓库分别构建发布附件；Git 同步保留源代码历史。
 

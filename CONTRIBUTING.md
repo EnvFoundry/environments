@@ -2,6 +2,8 @@
 
 Develop an environment in its own EnvFoundry repository. Use this repository for the catalogue, shared connection guidance and cross-environment examples.
 
+For a development prompt and the shared content and connection structure, read [Build a research environment](AUTHORING.md) or [创建研究环境](AUTHORING.zh-CN.md). Keep environment-specific guidance in its own repository and link to this shared guide.
+
 ## Improve an existing environment
 
 Read its README and contributor instructions. Start from a concrete research operation, workload or failure. Keep domain behavior in the environment and host-specific behavior in its adapters. Preserve existing inputs, outputs and stored records, or document a versioned migration.
