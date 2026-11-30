@@ -2,7 +2,7 @@
 
 **Open environments for autonomous research.**
 
-[中文](README.zh-CN.md) · [Catalogue](catalog.json) · [Connection guide](CONNECT.md) · [Contribute](CONTRIBUTING.md)
+[中文](README.zh-CN.md) · [Catalogue](catalog.json) · [Build an environment](AUTHORING.md) · [Connection guide](CONNECT.md) · [Contribute](CONTRIBUTING.md)
 
 EnvFoundry is a workshop for building, maintaining and extending research environments. An environment brings together the software, resources, operations and records needed to do a kind of research. People and agents use the same underlying implementation.
 
@@ -70,6 +70,8 @@ New development and pull requests belong in the EnvFoundry repositories. Downloa
 Use one development home per change. An existing personal-repository branch can be brought into its EnvFoundry counterpart through a pull request, retaining its commits. Publishing new releases from EnvFoundry is independent of the original releases.
 
 ## Extend the workshop
+
+Use [Build a research environment](AUTHORING.md) for a copyable development prompt, content organization and agent/Origo connection guidance. [中文开发指南](AUTHORING.zh-CN.md).
 
 New research environments belong in their own repositories. Add an entry here when someone can install the environment and run a meaningful example. Shared conventions describe discovery and connection; domain models, execution engines and dependencies stay with the environment that owns them.
 
